@@ -2,8 +2,6 @@ import streamlit as st
 
 from modules.payment_review import payment_review_module as prm
 
-st.set_page_config(page_title="Payment & Review")
-
 st.title("Payment & Review Management")
 
 st.header("Payment Summary")
