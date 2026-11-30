@@ -1,0 +1,6 @@
+The database schema is fully normalized to Third Normal Form (3NF).
+
+1. First Normal Form (1NF) is satisfied: all attributes are atomic with no repeating groups. One‑to‑many relationships are decomposed into separate tables.
+2. Second Normal Form (2NF) eliminates partial functional dependencies. For composite primary keys in `order_item` and `payment`, every non‑key attribute fully depends on the whole composite primary‑key. Simple‑primary‑key tables automatically satisfy 2NF.
+3. Third Normal Form (3NF) removes transitive dependencies. Re‑peating descriptive attributes such as geolocation mapping, customer‑person identity and product category translations are extracted into standalone dimension tables (`geolocation`, `customer_profile`, `product_category`). Foreign‑keys link fact tables to dimension tables instead of duplicating text‑based descriptive fields.
+Twelve custom indexes are created for analytical workload, accelerating filtering, joining and aggregation for seller, customer and product business modules. Foreign‑key constraints are enabled to maintain referential integrity; zero orphan foreign‑key rows after dataset import.
