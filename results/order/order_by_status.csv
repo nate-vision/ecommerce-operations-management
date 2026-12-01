@@ -1,0 +1,9 @@
+order_status,order_count,share_pct,total_gmv,avg_item_total
+delivered,96478,97.02,15419773.75,139.93
+shipped,1107,1.11,177129.34,149.48
+canceled,625,0.63,105885.72,195.36
+unavailable,609,0.61,2140.49,305.78
+invoiced,314,0.32,68988.75,192.17
+processing,301,0.3,69394.11,194.38
+created,5,0.01,0.0,0.0
+approved,2,0.0,241.08,80.36
